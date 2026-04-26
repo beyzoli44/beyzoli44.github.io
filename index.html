@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyza Mazıcı | Portfolio & CV</title>
+  <link rel="stylesheet" href="stil.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body> 
+  <header>
+    <div class="header-container">
+      <h1>Beyza Mazıcı</h1>
+      <nav>
+        <a href="#hero">Ana Sayfa</a>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#deneyim">Deneyim & Eğitim</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#iletisim">İletişim</a>
+        <button id="theme-toggle" class="theme-btn" title="Temayı Değiştir">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <img src="beyza_foto.jpeg" alt="Beyza Mazıcı" class="profile-img">
+        <h2>Merhaba, Ben Beyza 🚀</h2>
+        <p class="subtitle">Yazılım Mühendisliği Öğrencisi & Geleceğin UI/UX Tasarımcısı</p>
+        <div class="hero-buttons">
+          <a href="#projeler" class="btn btn-primary">Projelerimi Gör</a>
+          <a href="/beyza-mazici-cv.pdf" download class="btn btn-secondary"><i class="fa-solid fa-download"></i> CV'mi İndir</a>
+        </div>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/beyzamazici" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/beyzoli44" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="hakkimda" class="about-section">
+      <div class="section-title">
+        <h2>Hakkımda</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>İnönü Üniversitesi'nde Yazılım Mühendisliği 2. sınıf öğrencisiyim. Hem backend mimarilerine (Django, C) hem de modern web standartlarına ilgi duyuyorum. Yakın gelecekte alacağım kapsamlı UI/UX eğitimleriyle, yazdığım kodları kusursuz tasarımlarla birleştirmeyi ve Erasmus programıyla global bir vizyon kazanmayı hedefliyorum.</p>
+          <div class="audio-container">
+            <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 5px;">🎵 Çalışırken Dinlediklerim:</p>
+            <audio src="/alex-productions-love-story (1).mp3" controls muted loop></audio>
+          </div>
+        </div>
+        <div class="skills-container">
+          <h3>Teknik Yetenekler</h3>
+          <div class="skills-tags">
+            <span class="tag">Python (Django)</span>
+            <span class="tag">C Programlama</span>
+            <span class="tag">HTML5 & CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Veri Yapıları</span>
+          </div>
+          <h3>İlgi Alanları & Araçlar</h3>
+          <div class="skills-tags">
+            <span class="tag outline">UI/UX Tasarım</span>
+            <span class="tag outline">Siber Güvenlik & OSINT</span>
+            <span class="tag outline">Proje Yönetimi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deneyim" class="timeline-section">
+      <div class="section-title">
+        <h2>Deneyim & Sertifikalar</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>İnsan Kaynakları Başkanı</h3>
+            <h4>Yapay Zeka Topluluğu | 2026</h4>
+            <p>Topluluk içi organizasyon süreçlerini yönettim. Bilim ve Teknoloji Haftası kapsamında endüstri partnerleriyle ortaklaşa düzenlenen zirvenin davet ve koordinasyon süreçlerini başarıyla yürüttüm.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Digital Leadership Academy</h3>
+            <h4>Galatasaray & Boğaziçi Üniversitesi | Şubat 2026</h4>
+            <p>Dijital liderlik, inovasyon ve teknoloji yönetimi üzerine yoğunlaştırılmış eğitim programını yüksek başarı oranıyla tamamladım.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>AI4ResilientYouth Sertifika Programı</h3>
+            <h4>Kodluyoruz & Avustralya Büyükelçiliği | 2025</h4>
+            <p>Yapay zeka ve teknoloji odaklı 51 saatlik projeli eğitim kampını başarıyla bitirerek sertifika almaya hak kazandım.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projeler" class="projects-section">
+      <div class="section-title">
+        <h2>Projelerim</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="project-grid">
+        <div class="project-card">
+          <div class="project-info">
+            <h3>Öğrenci Not Yönetim Sistemi</h3>
+            <p>Üniversite ortamına uygun, öğrencilerin notlarını ve akademik durumlarını takip edebildikleri, veritabanı bağlantılı dinamik bir web uygulaması.</p>
+            <div class="project-tags">
+              <span>Django</span>
+              <span>Python</span>
+              <span>HTML/CSS</span>
+            </div>
+            <a href="https://github.com/beyzamazici/ogrenci-not-yonetim-sistemi" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> Kodları İncele</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-info">
+            <h3>OSINT & Bilgi Toplama Scriptleri</h3>
+            <p>Etik hackleme ve siber güvenlik araştırmaları kapsamında, açık kaynak istihbaratı (OSINT) yapmak üzere geliştirilmiş Python tabanlı otomasyon araçları.</p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Cyber Security</span>
+            </div>
+            <a href="https://github.com/beyzamazici/osint-scriptleri" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> Kodları İncele</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="iletisim" class="contact-section">
+      <div class="section-title">
+        <h2>İletişime Geçin</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-container">
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="input-group">
+            <input type="text" name="name" placeholder="Adınız Soyadınız" required />
+            <input type="email" name="email" placeholder="E-mail Adresiniz" required />
+          </div>
+          <textarea id="message" name="message" placeholder="Mesajınız..." required oninput="updateCharCount()"></textarea>
+          <div id="charCount" class="char-counter">0/150 karakter</div>
+          <button type="submit" class="btn btn-primary">Mesaj Gönder</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Beyza Mazıcı. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

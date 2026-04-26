@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>It's Beyza | İletişim</title>
+  <link rel="stylesheet" href="stil.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"/>
+</head>
+<body>
+  <header>
+    <h1>It's Beyza</h1>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="hakkimda.html">Hakkında</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <div class="audio-container">
+    <audio src="/alex-productions-love-story (1).mp3" controls autoplay muted loop></audio>
+  </div>
+
+  <main>
+    <section class="contact-section">
+      <h2>Sosyal Medya</h2>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/beyzamazici" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://x.com/?lang=tr" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </section>
+
+    <section>
+      <h2>İletişime Geçin</h2>
+      <form onsubmit="handleSubmit(event)">
+        <input type="text" placeholder="Adınız" required />
+        <input type="email" placeholder="E-mail" name="email" required />
+        <textarea id="message" placeholder="Mesajınız (max 50 karakter)" maxlength="50" required oninput="updateCharCount()"></textarea>
+        <div id="charCount" class="char-counter">0/50 karakter</div>
+        <button type="submit">Gönder</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 It's Beyza</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/darkmode-js@1.5.7/lib/darkmode-js.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
